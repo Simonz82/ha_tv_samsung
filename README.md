@@ -13,7 +13,8 @@ Samsung-style remote control card for Home Assistant, for Tizen TVs (`samsungtv_
 - D-pad, OK, Back/Home/Info/Menu/Guide/Source, number pad pop-up, VOL and CH rockers, mute, colour keys, transport, app tiles.
 - With the TV off or unavailable every key is disabled except Power.
 
-## Installation (HACS)
+## Installation (HACS / Marketplace)
+From Home Assistant 2026.11 HACS is the built-in **Marketplace** (Settings > Marketplace); the button below opens the repository there.
 1. Click the button below to open the repository in HACS:
 
    [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Simonz82&repository=ha_tv_samsung&category=plugin)
@@ -51,7 +52,7 @@ An app is launched with `select_source` when it is in `source_list` (or `source`
 `media_player.turn_on/turn_off/volume_up/volume_down/volume_mute/volume_set/media_play/media_pause/media_stop/select_source/select_sound_mode/play_media (send_key, app)`, `samsungtv_smart.select_picture_mode`, `samsungtv_smart.set_art_mode`.
 
 ## Italiano
-Card telecomando in stile Samsung per TV Tizen. Su telefono mostra il telecomando verticale, su tablet/desktop affianca il pannello con media, sorgenti, app, volume e modalita. Installazione da HACS: pulsante My Home Assistant in cima alla pagina, oppure a mano Repository personalizzati > `https://github.com/Simonz82/ha_tv_samsung` > tipo Dashboard. Configurazione come sopra; con TV spenta e' attivo solo il tasto di accensione.
+Card telecomando in stile Samsung per TV Tizen. Su telefono mostra il telecomando verticale, su tablet/desktop affianca il pannello con media, sorgenti, app, volume e modalita. Installazione da HACS / Marketplace (da Home Assistant 2026.11 HACS e' il Marketplace integrato): pulsante My Home Assistant in cima alla pagina, oppure a mano Repository personalizzati > `https://github.com/Simonz82/ha_tv_samsung` > tipo Dashboard. Configurazione come sopra; con TV spenta e' attivo solo il tasto di accensione.
 
 La vecchia card YAML (basata su `tv-card`) e' nella cartella [`legacy/`](legacy/).
 
